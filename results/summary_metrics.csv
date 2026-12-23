@@ -1,0 +1,4 @@
+system,n_tasks,success_rate_%,first_pass_success_%,test_pass_rate_%,avg_reward,avg_time_s,avg_llm_calls
+A: Single Qwen,10,30.0,30.0,30.0,3.0,11.43799912929535,1.0
+B: Fixed multi-agent,10,20.0,20.0,20.0,-0.4,95.38438453674317,7.8
+C: Q-Learning multi-agent,10,20.0,20.0,20.0,2.0,49.99004440307617,3.0

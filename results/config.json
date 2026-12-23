@@ -1,0 +1,42 @@
+{
+  "run_mode": "smoke",
+  "sizes": {
+    "train": 10,
+    "eval": 8,
+    "test": 10,
+    "episodes": 60
+  },
+  "seed": 42,
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "use_4bit": true,
+  "alpha": 0.1,
+  "call_cost_used_in_training": 0.5,
+  "gamma": 0.9,
+  "eps_start": 1.0,
+  "eps_min": 0.05,
+  "max_retries": 3,
+  "pass_reward": 10.0,
+  "timeout_cost": 2.0,
+  "show_example_test": false,
+  "n_train": 10,
+  "n_eval": 8,
+  "n_test": 10,
+  "tuning_grid": [
+    {
+      "alpha": 0.1,
+      "call_cost": 0.5
+    },
+    {
+      "alpha": 0.3,
+      "call_cost": 0.5
+    },
+    {
+      "alpha": 0.1,
+      "call_cost": 1.0
+    },
+    {
+      "alpha": 0.1,
+      "call_cost": 0.25
+    }
+  ]
+}

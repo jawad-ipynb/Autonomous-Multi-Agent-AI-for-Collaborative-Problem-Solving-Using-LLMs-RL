@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "alpha": 0.1,
+    "gamma": 0.9,
+    "eps_start": 1.0,
+    "eps_min": 0.05,
+    "eps_decay": 0.9311573921596051,
+    "max_retries": 3,
+    "seed": 42,
+    "n_updates": 82
+  },
+  "actions": [
+    "ACCEPT_AND_FINISH",
+    "RETRY_SOLVER",
+    "REPLAN_THEN_SOLVE",
+    "STOP_FAILURE"
+  ],
+  "q": {
+    "APPROVE|PASS|0": [
+      4.68559,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "APPROVE|RUNTIME|0": [
+      0.0,
+      -0.19,
+      -0.28500000000000003,
+      0.0
+    ],
+    "APPROVE|RUNTIME|1": [
+      0.0,
+      -0.1,
+      -0.28500000000000003,
+      0.0
+    ],
+    "REJECT|RUNTIME|0": [
+      0.0,
+      -0.1,
+      -0.15000000000000002,
+      0.0
+    ],
+    "REJECT|RUNTIME|1": [
+      0.0,
+      0.0,
+      -0.15000000000000002,
+      0.0
+    ],
+    "APPROVE|RUNTIME|2": [
+      0.0,
+      -0.1,
+      -0.28500000000000003,
+      0.0
+    ],
+    "REJECT|RUNTIME|3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "REJECT|PASS|0": [
+      4.68559,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "APPROVE|RUNTIME|3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "APPROVE|PASS|2": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "APPROVE|WRONG|0": [
+      0.0,
+      -0.19,
+      -0.15000000000000002,
+      0.0
+    ],
+    "APPROVE|WRONG|1": [
+      0.0,
+      -0.1,
+      -0.15000000000000002,
+      0.0
+    ],
+    "REJECT|WRONG|2": [
+      0.0,
+      -0.1,
+      0.0,
+      0.0
+    ],
+    "APPROVE|WRONG|3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "REJECT|WRONG|1": [
+      0.0,
+      -0.1,
+      0.0,
+      0.0
+    ],
+    "APPROVE|WRONG|2": [
+      0.0,
+      -0.1,
+      -0.15000000000000002,
+      0.0
+    ],
+    "REJECT|WRONG|3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "visits": {
+    "APPROVE|PASS|0": [
+      6,
+      0,
+      0,
+      0
+    ],
+    "APPROVE|RUNTIME|0": [
+      0,
+      2,
+      2,
+      20
+    ],
+    "APPROVE|RUNTIME|1": [
+      0,
+      1,
+      2,
+      2
+    ],
+    "REJECT|RUNTIME|0": [
+      0,
+      1,
+      1,
+      16
+    ],
+    "REJECT|RUNTIME|1": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "APPROVE|RUNTIME|2": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "REJECT|RUNTIME|3": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "REJECT|PASS|0": [
+      6,
+      0,
+      0,
+      0
+    ],
+    "APPROVE|RUNTIME|3": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "APPROVE|PASS|2": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "APPROVE|WRONG|0": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "APPROVE|WRONG|1": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "REJECT|WRONG|2": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "APPROVE|WRONG|3": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "REJECT|WRONG|1": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "APPROVE|WRONG|2": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "REJECT|WRONG|3": [
+      0,
+      0,
+      0,
+      2
+    ]
+  }
+}
